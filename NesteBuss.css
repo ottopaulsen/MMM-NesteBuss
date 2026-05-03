@@ -1,0 +1,25 @@
+.border_bottom td{
+    border-bottom: 1pt solid #444444;
+}
+
+.border_top td{
+    border-top: 1pt solid #444444;
+}
+
+.buss-number {
+    padding-right: 20px;
+}
+.buss-from {
+    padding-right: 30px;
+}
+.buss-to {
+    padding-right: 30px;
+}
+
+.buss-realtime {
+    color: #33cc33;
+}
+
+.buss-not-realtime {
+    color: #888888;
+}
